@@ -1,0 +1,4 @@
+condition,accepted,unique_outputs,identical_outputs,error_message
+no seed (3 runs),False,,,gemini_text() got an unexpected keyword argument 'seed'
+same seed = 42 (3 runs),False,,,gemini_text() got an unexpected keyword argument 'seed'
+"different seeds 1,2,3",False,,,gemini_text() got an unexpected keyword argument 'seed'
