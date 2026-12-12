@@ -1,4 +1,3 @@
-::: {align="center"}
 # 🧪 Generative AI --- PR 1: Prompt Lab
 
 ### Explore Prompts. Experiment with Gemini. Learn from Feedback.
@@ -6,8 +5,6 @@
 A Gemini-powered Streamlit application for experimenting with prompt
 engineering techniques, testing generation parameters, classifying
 airline tweets, and evaluating AI tools.
-
-`<br>`{=html}
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -45,7 +42,10 @@ opportunities to improve prompts.
 -   Evaluate model responses using suitable metrics and practical tests.
 
 ------------------------------------------------------------------------
+## **Streamlit Link**
 
+- [https://genratice-ai-pr-1.streamlit.app/]
+------------------------------------------------------------------------
 ## 🚀 Key Features
 
   -----------------------------------------------------------------------
@@ -145,15 +145,9 @@ Generative_AI_PR1/
 └── README.md                  # Project documentation
 ```
 
-*Keep the folder and file names in this tree aligned with the final
-structure of your GitHub repository. Add generated CSV files and
-screenshots when they are available.*
-
 -----------------------------------------------------------------------
 
 ## 🧪 Practical Experiments
-
-The practical notebook is organized around the following study areas.
 
 ### Task 1 --- Environment & Gemini API Setup
 
@@ -251,7 +245,6 @@ skill where accessible.
   Feedback collection              Add genuine user ratings
   Screenshots and video            Add final evidence
 
-Update this table to reflect the actual state of your final submission.
 
 ------------------------------------------------------------------------
 
