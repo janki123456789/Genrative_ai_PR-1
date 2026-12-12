@@ -1,0 +1,9 @@
+Test,Input,Actual result,Pass/Fail
+Empty,'',"status=validation, label=None, truncated=False",PASS
+Whitespace,' \\t \\n ',"status=ok, label=neutral, truncated=False",NOT RUN / FAIL
+Very long,'Delayed again and nobody tells us anything. Delayed again and nobody tells us anything. Delayed agai',"status=ok, label=negative, truncated=True",PASS
+URL + mention,'@united thanks for fixing my seat! https://t.co/abc123 @DeltaAssist',"status=ok, label=positive, truncated=False",PASS
+Hashtag + emoji,'#BestFlightEver ✈️😍 thank you @JetBlue #blessed',"status=ok, label=positive, truncated=False",PASS
+Negation,'The service was not good at all',"status=ok, label=negative, truncated=False",PASS
+Sarcasm,"'Oh great, another 4-hour delay. Love waiting at the gate. #not'","status=ok, label=negative, truncated=False",PASS
+Mixed sentiment,'Crew was wonderful but my bag never showed up and nobody will help.',"status=ok, label=negative, truncated=False",PASS

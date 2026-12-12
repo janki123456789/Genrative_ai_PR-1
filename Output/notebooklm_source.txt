@@ -1,0 +1,2 @@
+Skyline Air quarterly note (fictional, written for this lab).
+In the third quarter Skyline Air operated 1,240 flights and cancelled 38 of them. The average delay was 17 minutes. Customer complaints fell from 412 in the second quarter to 355 in the third quarter. In August the airline introduced free Wi-Fi on 15 routes. The baggage mishandling rate was 4.1 per 1,000 passengers.

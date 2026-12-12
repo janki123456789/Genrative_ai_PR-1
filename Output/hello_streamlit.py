@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from google import genai
 
 load_dotenv()
-MODEL_ID = os.getenv("MODEL_ID", "gemini-3.5-flash-lite")
+MODEL_ID = os.getenv("MODEL_ID", "gemini-3.8-flash")
 
 st.set_page_config(page_title="Hello Prompt Lab")
 st.title("Hello, Prompt Lab")

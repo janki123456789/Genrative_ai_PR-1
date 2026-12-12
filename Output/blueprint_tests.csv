@@ -1,0 +1,6 @@
+test,input,expected,actual,pass
+Clear positive,@Delta thanks for the smooth flight and the friendly crew!,positive,positive,PASS
+Clear negative,@United my bag is lost and nobody will help me.,negative,negative,PASS
+Neutral flight-status question,@AmericanAir what is the status of flight 1234 to Chicago?,neutral,neutral,PASS
+Mixed sentiment,@JetBlue the seats were great but the 3 hour delay ruined my trip.,negative,negative,PASS
+Irrelevant input,What is the capital of France?,neutral-or-note,neutral,PASS
