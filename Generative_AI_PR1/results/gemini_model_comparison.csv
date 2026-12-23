@@ -1,0 +1,77 @@
+Model,Response,Latency (seconds),Input Tokens,Output Tokens,Status
+gemini-3.8-flash,"### The Importance of AI in Healthcare
+
+Artificial Intelligence (AI) is transforming the healthcare industry. It helps doctors work faster, reduces human error, and improves patient care. By analyzing massive amounts of medical data in seconds, AI can find patterns that humans might miss, ultimately saving lives and reducing medical costs.
+
+---
+
+### 1. Five Applications of AI
+
+1. **Detecting Diseases Early (Medical Imaging):**  
+   AI can look at X-rays, MRIs, and CT scans to find signs of diseases like cancer or pneumonia very early, often before a human doctor can spot them.
+
+2. **Discovering New Medicines:**  
+   Making a new drug usually takes over ten years. AI can test millions of chemical combinations on a computer in a few weeks, helping scientists create new medicines much faster.
+
+3. **Virtual Health Assistants (Chatbots):**  
+   AI-powered chatbots can answer patients’ health questions 24/7, remind them to take their medicine, and help them book appointments.
+
+4. **Robot-Assisted Surgery:**  
+   Surgeons use AI-guided robots to perform complex surgeries. These robots can make very tiny, precise cuts, which helps patients heal faster and bleed less.
+
+5. **Personalized Treatment Plans:**  
+   Every person’s body is different. AI looks at a patient’s medical history and genetics to recommend the best specific treatment for that individual.
+
+---
+
+### 2. Two Challenges of AI
+
+1. **Privacy and Data Security:**  
+   AI needs access to a lot of personal medical records to learn. If these systems are not properly protected, sensitive patient data could be stolen or leaked.
+
+2. **Risk of Errors and Bias:**  
+   AI is not perfect. If the data used to train the AI has mistakes or leaves out certain groups of people, the AI can give wrong diagnoses. Doctors still need to double-check AI recommendations.
+
+---
+
+### 3. Conclusion
+
+AI is a powerful tool that is changing healthcare for the better. It is not here to replace human doctors, but to support them so they can treat patients faster, more accurately, and with fewer mistakes.",43.09,39,454,Success
+gemini-3.5-flash,"Artificial Intelligence (AI) is very important in healthcare because it helps doctors save lives, work faster, and treat patients better. 
+
+Here is a simple breakdown of its applications, challenges, and future.
+
+---
+
+### **5 Applications of AI in Healthcare**
+
+1. **Finding Diseases Early (Medical Diagnosis)**  
+   AI can look at medical images like X-rays, MRIs, and CT scans very quickly. It helps doctors spot diseases like cancer or heart problems early, often before a human doctor can see them.
+
+2. **Making New Medicines Faster**  
+   Developing a new drug usually takes many years and costs a lot of money. AI can test millions of chemical combinations on a computer in a few days to find useful new medicines much faster.
+
+3. **Robot-Assisted Surgery**  
+   AI-powered robots can help surgeons perform delicate surgeries with extreme precision. This leads to smaller cuts, less pain, and faster recovery for patients.
+
+4. **Virtual Health Assistants (Chatbots)**  
+   AI chatbots can answer basic patient questions 24/7, remind people to take their medicine, and help book doctor appointments. This saves time for medical staff.
+
+5. **Personalized Patient Care**  
+   Every person is different. AI can look at a patient’s medical history and genes to suggest the best treatment plan specifically for that individual, rather than a one-size-fits-all approach.
+
+---
+
+### **2 Challenges of AI in Healthcare**
+
+1. **Data Privacy and Security**  
+   AI needs a huge amount of personal health data to learn and work. If this sensitive data is stolen or leaked by hackers, it can violate patient privacy.
+
+2. **Risk of Errors and Lack of Trust**  
+   AI is not perfect. If it is trained on bad or incomplete data, it can make wrong diagnoses. Also, many doctors and patients may find it hard to trust a machine with life-and-death decisions.
+
+---
+
+### **Conclusion**
+
+AI is transforming healthcare by making medical care faster, more accurate, and more accessible. While challenges like privacy and errors must be carefully managed, AI is not meant to replace human doctors—it is a powerful tool to help them provide better care.",33.47,39,468,Success

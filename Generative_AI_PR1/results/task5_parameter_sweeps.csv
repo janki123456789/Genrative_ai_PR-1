@@ -1,0 +1,5 @@
+temperature,unique_outputs,mean_jaccard,error
+0.0,4,0.239,None
+0.5,3,0.461,None
+1.0,5,0.395,None
+1.5,3,0.52,None

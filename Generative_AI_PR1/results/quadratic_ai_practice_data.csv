@@ -1,0 +1,11 @@
+CustomerID,SubscriptionType,TotalSessions,FeedbackScore,IsChurned
+C001,Basic,12,4.2,0
+C002,Premium,25,4.8,0
+C003,Basic,8,2.1,1
+C004,Standard,17,3.5,0
+C005,Premium,5,1.8,1
+C006,Standard,21,4.0,0
+C007,Basic,6,2.5,1
+C008,Premium,30,4.9,0
+C009,Standard,9,2.9,1
+C010,Basic,15,3.8,0
